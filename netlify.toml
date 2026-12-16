@@ -1,0 +1,11 @@
+# Static site: a single self-contained HTML page (Tailwind and fonts load from CDNs),
+# so there is no framework, package manager or build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page isn't named index.html, so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/sri_pechiamman_traders_appliance_sales_service_website.html"
+  status = 200
